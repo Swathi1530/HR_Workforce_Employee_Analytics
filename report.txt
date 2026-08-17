@@ -1,0 +1,30 @@
+HR WORKFORCE & EMPLOYEE ANALYTICS REPORT
+============================================================
+
+Total Employees: 40
+Total Departments: 5
+Average Age: 32.23
+Average Salary: ₹54,625.00
+Average Experience: 7.83 years
+Average Performance Rating: 3.92
+Average Job Satisfaction: 3.70
+Average Working Hours: 43.75
+Attrition Rate: 17.50%
+
+Employees by Department:
+Department
+IT           11
+Finance       8
+HR            7
+Sales         7
+Marketing     7
+Name: count, dtype: int64
+
+Average Salary by Department:
+Department
+Finance      59875.00
+HR           45857.14
+IT           58909.09
+Marketing    47571.43
+Sales        57714.29
+Name: Salary, dtype: float64

@@ -1,0 +1,41 @@
+Employee_ID,Name,Age,Gender,Department,Job_Role,Salary,Experience_Years,Performance_Rating,Job_Satisfaction,Work_Hours_Per_Week,Overtime,Attrition
+E001,Rahul,25,Male,IT,Software Engineer,45000,2,4,4,40,No,No
+E002,Priya,28,Female,HR,HR Executive,38000,4,3,3,42,Yes,No
+E003,Arjun,32,Male,Finance,Financial Analyst,52000,7,5,4,45,Yes,No
+E004,Sneha,24,Female,IT,Data Analyst,42000,1,4,5,40,No,No
+E005,Kiran,35,Male,Sales,Sales Executive,48000,10,3,2,48,Yes,Yes
+E006,Anjali,29,Female,Marketing,Marketing Executive,46000,5,4,4,42,No,No
+E007,Vikram,41,Male,IT,Project Manager,75000,15,5,5,45,No,No
+E008,Divya,27,Female,Finance,Accountant,44000,3,3,3,40,No,No
+E009,Suresh,38,Male,Sales,Sales Manager,68000,12,4,3,50,Yes,Yes
+E010,Meena,26,Female,HR,Recruiter,40000,2,4,4,41,No,No
+E011,Ravi,30,Male,IT,Backend Developer,55000,6,4,4,44,Yes,No
+E012,Pooja,33,Female,Marketing,Marketing Manager,62000,8,5,5,43,No,No
+E013,Manoj,45,Male,Finance,Finance Manager,82000,18,5,4,46,Yes,No
+E014,Kavya,23,Female,IT,Junior Developer,36000,1,3,4,40,No,No
+E015,Ajay,37,Male,Sales,Sales Executive,47000,11,2,2,49,Yes,Yes
+E016,Swathi,31,Female,HR,HR Manager,65000,9,5,5,42,No,No
+E017,Venkat,29,Male,IT,Data Scientist,70000,5,5,4,45,Yes,No
+E018,Lakshmi,34,Female,Finance,Senior Accountant,58000,9,4,4,43,No,No
+E019,Harish,40,Male,Sales,Sales Manager,72000,14,3,2,51,Yes,Yes
+E020,Keerthi,27,Female,Marketing,Content Specialist,43000,3,4,4,40,No,No
+E021,Naveen,36,Male,IT,DevOps Engineer,68000,10,5,4,44,Yes,No
+E022,Deepika,25,Female,HR,HR Executive,39000,2,3,3,42,No,No
+E023,Prasad,43,Male,Finance,Finance Manager,78000,17,4,4,45,Yes,No
+E024,Sindhu,30,Female,Marketing,Digital Marketer,47000,6,4,5,41,No,No
+E025,Ramesh,39,Male,Sales,Sales Executive,49000,13,2,2,50,Yes,Yes
+E026,Tejaswi,28,Female,IT,Data Analyst,50000,4,5,4,42,No,No
+E027,Chaitanya,34,Male,HR,HR Business Partner,60000,9,4,4,43,No,No
+E028,Harini,26,Female,Finance,Financial Analyst,51000,3,4,4,40,No,No
+E029,Surya,42,Male,IT,Technical Lead,85000,18,5,5,46,Yes,No
+E030,Neha,29,Female,Marketing,Marketing Executive,45000,5,3,3,44,Yes,No
+E031,Anil,33,Male,Sales,Sales Manager,70000,9,4,3,48,Yes,Yes
+E032,Shilpa,24,Female,HR,Recruiter,37000,1,4,4,40,No,No
+E033,Rohit,31,Male,IT,Software Engineer,57000,7,4,4,43,No,No
+E034,Aishwarya,35,Female,Finance,Senior Accountant,59000,10,5,4,42,No,No
+E035,Naresh,44,Male,Sales,Sales Executive,50000,20,2,2,52,Yes,Yes
+E036,Monika,27,Female,Marketing,Content Specialist,44000,3,4,4,40,No,No
+E037,Varun,30,Male,IT,Cloud Engineer,65000,6,5,4,45,Yes,No
+E038,Bhavya,32,Female,HR,HR Executive,42000,7,3,3,41,No,No
+E039,Krishna,38,Male,Finance,Financial Analyst,55000,13,4,3,44,Yes,No
+E040,Rekha,29,Female,Marketing,Digital Marketer,46000,5,4,4,42,No,No
